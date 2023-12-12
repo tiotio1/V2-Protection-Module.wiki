@@ -1,4 +1,4 @@
-## Política de Privacidade para V2 Protection Module
+# Política de Privacidade para V2 Protection Module
 
 Última atualização: 08/12/2023
 
