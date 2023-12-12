@@ -1,6 +1,6 @@
 **## # Política de Privacidade para V2 Protection Module**
 
-Última atualização: [Inserir Data]
+Última atualização: 08/12/2023
 
 Bem-vindo ao V2 Protection Module. Sua privacidade e a segurança de suas informações são de extrema importância para nós. Esta Política de Privacidade explica como coletamos, usamos, protegemos e compartilhamos informações ao usar a extensão V2 Protection Module.
 
